@@ -44,11 +44,22 @@ export type Experience = {
 
 export const experiences: Experience[] = [
  {
+  company: "Customer Obsession",
+  role: "Web Development Trainee",
+  context: "Casablanca",
+  period: "Nov 2026 – Present",
+  points: [
+    "Web development",
+  ],
+  stack: ["Web Development"],
+},
+ {
   company: "Munisys",
   role: "IT Support Technician",
   context: "Banking / enterprise IT environment",
+  period: "Jun 2025 – 15 May 2026",
   points: [
-    "Provided Level 1 technical support for business users",
+    "Provided on-site (OSS) technical support for business users",
     "Diagnosed and resolved hardware and software incidents",
     "Set up and maintained workstations and peripherals",
     "Performed basic network troubleshooting",

@@ -234,7 +234,7 @@ IT Support Technician
 
 Highlight responsibilities such as:
 
-Level 1 technical support
+On-site (OSS) technical support
 
 Hardware and software troubleshooting
 

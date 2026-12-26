@@ -12,7 +12,7 @@ const cards = [
   {
     Icon: Building2,
     title: "Experience",
-    text: "IT Support Technician in a banking environment",
+    text: "Web Development Trainee at Customer Obsession, Casablanca",
   },
   {
     Icon: Code2,
@@ -42,10 +42,12 @@ export function About() {
             managing calls for applications, built with React, Spring Boot and MySQL.
           </p>
           <p>
-            Alongside development, I work as an IT Support Technician in a banking environment,
-            where I handle troubleshooting, workstation and network issues, and incident management
-            for business users. That experience shapes how I build software: reliability,
-            traceability and real user needs come first.
+            Alongside development, I worked as an IT Support Technician (on-site support) in a
+            banking environment from June 2025 to May 2026, where I handled troubleshooting,
+            workstation and network issues, and incident management for business users. I am
+            currently a Web Development Trainee at Customer Obsession in Casablanca. That
+            experience shapes how I build software: reliability, traceability and real user needs
+            come first.
           </p>
           <p>
             I&apos;m interested in building web applications, designing clean APIs and databases, and
