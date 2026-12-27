@@ -49,9 +49,12 @@ export const experiences: Experience[] = [
   context: "Casablanca",
   period: "Nov 2026 – Present",
   points: [
-    "Web development",
+    "Full-stack web development on a multi-tenant SaaS platform",
+    "Built admin and sales workflows: leads, quotes, invoices and manager validation",
+    "Worked across the React frontend, API, database schema and migrations",
+    "Tested flows end to end with test tenants before delivery",
   ],
-  stack: ["Web Development"],
+  stack: ["React", "REST APIs", "PostgreSQL", "Git"],
 },
  {
   company: "Munisys",
@@ -85,6 +88,22 @@ export const experiences: Experience[] = [
 
 
 
+export const featuredProject = {
+  name: "Call Management",
+  title: "Call Management — calls for applications platform",
+  description:
+    "Full-stack platform for managing calls for applications: candidate registration, application tracking and evaluator workflows. React + MUI frontend on Vercel, Spring Boot API on SnapDeploy, TiDB (MySQL) database.",
+  liveUrl: "https://call-management-alpha.vercel.app/login",
+  githubUrl: "https://github.com/saades-safryouy/call_management",
+  tech: ["React", "Material UI", "Spring Boot", "REST APIs", "JWT", "TiDB / MySQL"],
+  demoLogin: {
+    label: "Demo candidate login",
+    email: "candidate@attijariwafa-demo.com",
+    password: "Demo@2026",
+  },
+  note: "Free-tier backend sleeps after idle time — the first login can take about a minute.",
+};
+
 export const skillGroups = [
   {
     category: "Frontend",
@@ -107,7 +126,7 @@ export const skillGroups = [
 
 export type Certification = {
   name: string;
-  issuer: string;
+  issuer?: string;
   date: string;
   credentialUrl?: string;
 };
@@ -120,7 +139,6 @@ export const certifications: Certification[] = [
   },
   {
     name: "Relational to Document Model MongoDB",
-    issuer: "Issuing organization",
     date: "2025-11-01",
   },
 ];

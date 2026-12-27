@@ -20,7 +20,7 @@ export function Certifications() {
                   <Award className="h-5 w-5" />
                 </span>
                 <h3 className="mt-4 text-base font-medium">{cert.name}</h3>
-                <p className="mt-1 text-sm text-muted-foreground">{cert.issuer}</p>
+                {cert.issuer ? <p className="mt-1 text-sm text-muted-foreground">{cert.issuer}</p> : null}
                 <p className="mt-1 font-mono text-xs text-muted-foreground">{cert.date}</p>
                 {cert.credentialUrl ? (
                   <a
@@ -31,11 +31,7 @@ export function Certifications() {
                   >
                     View credential <ExternalLink className="h-3.5 w-3.5" />
                   </a>
-                ) : (
-                  <span className="mt-4 font-mono text-xs text-muted-foreground/70">
-                    Credential link — to add
-                  </span>
-                )}
+                ) : null}
               </article>
             </Reveal>
           ))}
